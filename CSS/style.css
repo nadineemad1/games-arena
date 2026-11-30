@@ -1,0 +1,325 @@
+:root {
+    --main-primary: #CBFF1C;
+    --secondary-color: #0C0E13;
+    --contact-bg: #1E2938;
+    --text-grey: #9398a3;
+
+}
+*{
+    scroll-padding-top:85px;
+}
+
+body {
+    font-family: "Tektur", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+.text-main-color {
+    color: var(--main-primary);
+}
+
+.text-grey-color {
+    color: var(--text-grey);
+}
+
+.bg-contact {
+    background-color: var(--contact-bg);
+}
+
+.bg-main-primary {
+    background-color: var(--main-primary);
+}
+
+.bg-secondary-color {
+    background-color: var(--secondary-color);
+}
+
+.bg-linear-games {
+    background: linear-gradient(to top, rgb(203, 255, 28, 0.8) 10%, rgb(203, 255, 28, 0.3)40%, rgb(203, 255, 28, 0.2)70%, rgb(203, 255, 28, 0.1)90%);
+}
+
+.bg-linear {
+    background: linear-gradient(90deg, #cbff1c, #63fa4c);
+}
+
+/* start of hero section */
+.navbar .nav-link:hover {
+    color: var(--main-primary);
+}
+
+.navbar .nav-link.active{
+    color:var(--main-primary);
+}
+.hero-section {
+    background-image: linear-gradient(rgb(0, 0, 0, 0.85), rgb(0, 0, 0, 0.85)), url(../images/hero-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+
+.hero-section .hero-img img {
+    height: 400px;
+    object-fit: cover;
+    border: 4px solid transparent;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #CBFF1C, #4ade80) border-box;
+
+}
+
+.hero-section span {
+    color: var(--main-primary);
+}
+
+header h1 {
+    font-family: "Days One", sans-serif;
+    font-size: 60px;
+}
+
+.btn-main-colour {
+    background-color: var(--main-primary);
+}
+
+.hero-img .badge {
+    transform: translate(-30px, -70px);
+}
+
+.btn-button1 {
+    --bs-btn-color: #000;
+    --bs-btn-bg: var(--main-primary);
+    --bs-btn-border-color: var(--main-primary);
+    --bs-btn-hover-color: #000;
+    --bs-btn-hover-bg: var(--main-primary);
+    --bs-btn-hover-border-color: var(--main-primary);
+}
+
+.btn-button2 {
+    --bs-btn-color: var(--main-primary);
+    --bs-btn-bg: transparent;
+    --bs-btn-border-color: var(--main-primary);
+    --bs-btn-hover-color: #000;
+    --bs-btn-hover-bg: var(--main-primary);
+    --bs-btn-hover-border-color: var(--main-primary);
+}
+
+/* end of hero section */
+
+
+/* start of our games section */
+
+.games .carousel-control-prev {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 2px solid white;
+
+}
+
+.games .carousel-control-next {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 2px solid white;
+
+}
+
+.games .carousel-control-prev:hover {
+    border-color: var(--main-primary);
+    color: var(--main-primary);
+}
+
+.games .carousel-control-next:hover {
+    border-color: var(--main-primary);
+    color: var(--main-primary);
+}
+
+.games-title {
+    opacity: 0;
+    transform: translateY(130%);
+    transition: transform 0.3s 0s, opacity 0.4s 0s;
+}
+
+.games-badges {
+    opacity: 0;
+    transform: translateY(-130%);
+    transition: transform 0.3s 0s, opacity 0.4s 0s;
+}
+
+.games-layer {
+    opacity: 0;
+    transition: opacity 0.4s 0s;
+}
+
+.games .inner:hover .games-title {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.games .inner:hover .games-badges {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.games .inner:hover .games-layer {
+    opacity: 1;
+}
+
+.games .inner:hover {
+    border: 2px solid var(--main-primary);
+
+}
+.label-line-left{
+    display:block;
+    width:60px;
+    height:2px;
+    background:linear-gradient(to left,#CBFF1C 0 60%,black 90% 100%);
+}
+
+.label-line-right{
+    display:block;
+    width:60px;
+    height:2px;
+    background:linear-gradient(to right,#CBFF1C 0 60%,black 90% 100%);
+}
+
+
+
+/* end of our games section */
+
+
+/* start of what we do section */
+
+.WhatWeDo .carousel-item img {
+    width: 100px;
+    height: 100px;
+}
+
+.moving {
+
+background-image:radial-gradient(#CBFF1C 0 10%,rgb(201, 255, 26,0.6) 20% 40%,#0000 60% 100% )
+}
+
+.WhatWeDo .card {
+  aspect-ratio: 1 / 1;      
+}
+
+
+.WhatWeDo .card-dynamic:hover {
+    border:2px solid var(--main-primary);
+
+}
+
+.WhatWeDo .card-dynamic::before{
+    content:"";
+    width:20px;
+    height:20px;
+    position:absolute;
+    background-color:var(--main-primary);
+    opacity:0;
+    top:14px;
+    left:14px;
+    clip-path:polygon(0 0,100% 0,0 100%);
+    transition:opacity 0.5s 0s;
+
+} 
+
+.WhatWeDo .card-dynamic::after{
+    content:"";
+    width:20px;
+    height:20px;
+    position:absolute;
+    background-color:var(--main-primary);
+    opacity:0;
+    bottom:14px;
+    right:14px;
+    clip-path:polygon(100% 0, 100% 100%, 0 100%);
+    transition:opacity 0.5s 0s; 
+} 
+.WhatWeDo .card-dynamic:hover::before,.WhatWeDo .card-dynamic:hover::after{
+  opacity:1;
+}
+/* 
+@keyframes moving-left {
+    from {
+        
+        transform: translateX(0);
+    }
+
+    to {
+        right:0;
+        transform: translateX(-50%);
+    }
+}  */
+
+/* end of what we do section */
+
+
+/* start of our team section */
+.rotating-word{
+    transform:translateY(90deg);
+}
+
+.card-layer{
+    background-color: rgb(0, 0, 0,0.5);
+}
+.vertical-text{
+    writing-mode:vertical-lr;
+}
+
+.grayscale-img {
+  filter: grayscale(100%);
+  transition: filter 0.3s 0s;
+}
+
+.card:hover .grayscale-img {
+  filter: grayscale(0%);
+
+}
+
+
+/* end of our team section */
+
+/* start of contact section */
+
+footer a:hover {
+    color: var(--main-primary);
+}
+
+footer i:hover {
+    color: var(--main-primary);
+}
+
+
+.form-control:focus,
+.form-select:focus {
+
+  border:2px solid var(--main-primary);   
+  box-shadow: none;      
+  background-color: #1E2938;                
+}
+
+.form-control,
+.form-select {
+  background-color: #1E2938;  
+  border: 2px solid #3a4560;   
+}
+
+.form-control::placeholder {
+  color: white;            
+  opacity: 0.7;
+}
+
+.form-select{
+    color:white;
+    opacity: 0.7;
+}
